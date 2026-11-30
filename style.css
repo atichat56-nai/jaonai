@@ -1,0 +1,182 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* เมนูด้านบน */
+nav {
+    background-color: #102a43;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+/* หน้าหลัก */
+.hero {
+    background: linear-gradient(#0006, #0006),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1500");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 160px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #0ea5e9;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #0284c7;
+}
+
+/* ส่วนประเทศต่าง ๆ */
+.destination {
+    padding: 70px 30px;
+    text-align: center;
+    scroll-margin-top: 75px;
+}
+
+.destination h2 {
+    font-size: 32px;
+    color: #102a43;
+    margin-bottom: 15px;
+}
+
+.destination > p {
+    margin-bottom: 35px;
+    color: #666;
+}
+
+.alternate {
+    background-color: #eaf4fa;
+}
+
+/* การ์ดสถานที่ท่องเที่ยว */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    transition: 0.3s;
+    padding-bottom: 25px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #0284c7;
+    margin: 20px 10px 12px;
+}
+
+.card p {
+    padding: 0 15px;
+    line-height: 1.6;
+}
+
+/* ท้ายเว็บไซต์ */
+footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* รองรับโทรศัพท์ */
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 10px;
+    }
+
+    .menu {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
